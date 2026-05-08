@@ -1,0 +1,65 @@
+body{
+    background-color: rgb(55, 2, 65);
+}
+#container{
+    text-align: center;
+    margin-top: 50px;   
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 2rem;
+    font-weight: bold;
+}
+button{
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    border-radius: 20px;
+    font-size: 50px;
+    background-color: bisque;
+}
+button:hover{
+    background-color: rgb(255, 255, 255);
+}
+#gif1{
+    position: fixed;
+  top: 0;
+  left: 0;
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+}
+#gif2{
+    position: fixed;
+  top: 0;
+  right: 0;
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+}
+#gif3{
+    position: fixed;
+  bottom: 0;
+  left: 15%;
+  transform: translateX(-50%);
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+}
+hr{
+    margin-top: 20px;
+    border: 1px solid rgb(231, 0, 0);
+}
+button:active{
+    background-color: rgb(255, 200, 0);
+}
+input{
+    padding: 10px;
+    font-size: 1.5rem;
+    border-radius: 20px;
+    border: none;
+    margin-top: 20px;
+}
+#diceimages img{
+    width: 100px;
+    height: 100px;
+}
